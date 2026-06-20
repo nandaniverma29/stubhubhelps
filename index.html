@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StubHub Support Assistance - 24/7 Help - Contact Now</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #1a1a2e;
+      background: #fff;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── TOP BAR ── */
+    .top-bar {
+      background: linear-gradient(90deg, #6a0dad, #7b2ff7);
+      color: #fff;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .top-bar a {
+      color: #fff;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 40px;
+      border-bottom: 1px solid #e8e0f5;
+      background: #fff;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .nav-brand span.logo {
+      font-size: 26px;
+      font-weight: 800;
+      color: #6a0dad;
+      letter-spacing: -0.5px;
+    }
+    .nav-brand span.tagline {
+      font-size: 13px;
+      color: #888;
+    }
+    .btn-call {
+      background: #7b2ff7;
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      padding: 11px 26px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+      display: inline-block;
+    }
+    .btn-call:hover { background: #6a0dad; }
+
+    /* ── HERO ── */
+    .hero {
+      background: #f0eaff;
+      text-align: center;
+      padding: 80px 20px 90px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 46px);
+      font-weight: 800;
+      color: #1a1a2e;
+      margin-bottom: 16px;
+      line-height: 1.15;
+    }
+    .hero p {
+      font-size: clamp(14px, 2vw, 17px);
+      color: #555;
+      max-width: 560px;
+      margin: 0 auto 36px;
+      line-height: 1.6;
+    }
+    .btn-hero {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #7b2ff7;
+      color: #fff;
+      border-radius: 50px;
+      padding: 16px 38px;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      border: none;
+    }
+    .btn-hero:hover { background: #6a0dad; transform: translateY(-1px); }
+    .btn-hero .phone-icon { font-size: 18px; }
+
+    /* ── CARDS SECTION ── */
+    .cards-section {
+      padding: 70px 40px;
+      text-align: center;
+    }
+    .cards-section h2 {
+      font-size: clamp(22px, 3.5vw, 32px);
+      font-weight: 800;
+      margin-bottom: 40px;
+      color: #1a1a2e;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .card {
+      border: 1px solid #e4daf5;
+      border-radius: 14px;
+      padding: 30px 22px 26px;
+      text-align: left;
+      transition: box-shadow 0.2s;
+      background: #fff;
+    }
+    .card:hover { box-shadow: 0 6px 24px rgba(123,47,247,0.12); }
+    .card-icon { font-size: 36px; margin-bottom: 16px; display: block; }
+    .card h3 { font-size: 16px; font-weight: 700; color: #1a1a2e; margin-bottom: 8px; }
+    .card p { font-size: 13.5px; color: #666; line-height: 1.55; margin-bottom: 18px; }
+    .card a.card-link {
+      color: #7b2ff7;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .card a.card-link:hover { color: #6a0dad; text-decoration: underline; }
+
+    /* ── DISCLAIMER ── */
+    .disclaimer {
+      padding: 20px 40px 50px;
+      display: flex;
+      justify-content: center;
+    }
+    .disclaimer-box {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 18px 28px;
+      max-width: 700px;
+      font-size: 13px;
+      color: #888;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #1a1a2e;
+      color: #aaa;
+      text-align: center;
+      padding: 36px 20px;
+    }
+    footer p { font-size: 13px; line-height: 2; }
+    footer a { color: #cc88ff; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .cards-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      nav { padding: 14px 20px; }
+      .nav-brand span.tagline { display: none; }
+      .cards-section { padding: 50px 16px; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .disclaimer { padding: 10px 16px 40px; }
+      .hero { padding: 56px 16px 64px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    📞 Need Assistance? Call Support: <a href="tel:+1(888)725-2068">+1(888)725-2068</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-brand">
+      <span class="logo">StubHub</span>
+      <span class="tagline">Independent Support Assistance</span>
+    </div>
+    <a href="tel:+1(888)725-2068" class="btn-call">Call Now</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>StubHub Order &amp; Ticket Assistance</h1>
+    <p>Get help with ticket purchases, transfers, refunds, account access, event changes, and payment issues.</p>
+    <a href="tel:+1(888)725-2068" class="btn-hero">
+      <span class="phone-icon">📞</span> Call +1(888)725-2068
+    </a>
+  </section>
+
+  <!-- CARDS -->
+  <section class="cards-section">
+    <h2>How Can We Help?</h2>
+    <div class="cards-grid">
+
+      <div class="card">
+        <span class="card-icon">🎟️</span>
+        <h3>Ticket Delivery Issues</h3>
+        <p>Help with ticket transfer or download problems.</p>
+        <a href="tel:+1(888)725-2068" class="card-link">Get Help</a>
+      </div>
+
+      <div class="card">
+        <span class="card-icon">💳</span>
+        <h3>Refund &amp; Cancellation</h3>
+        <p>Questions about event cancellations or refunds.</p>
+        <a href="tel:+1(888)725-2068" class="card-link">Contact Support</a>
+      </div>
+
+      <div class="card">
+        <span class="card-icon">👤</span>
+        <h3>Account Access</h3>
+        <p>Login, password reset, or verification issues.</p>
+        <a href="tel:+1(888)725-2068" class="card-link">Call Now</a>
+      </div>
+
+      <div class="card">
+        <span class="card-icon">📅</span>
+        <h3>Event Changes</h3>
+        <p>Rescheduled or postponed event guidance.</p>
+        <a href="tel:+1(888)725-2068" class="card-link">Speak With Us</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DISCLAIMER -->
+  <div class="disclaimer">
+    <div class="disclaimer-box">
+      This is an independent third-party assistance page. We are not affiliated with or officially connected to StubHub.
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Independent Support Assistance</p>
+    <p>Not affiliated with StubHub or its parent companies.</p>
+    <p>📞 <a href="tel:+1(888)725-2068">+1(888)725-2068</a></p>
+  </footer>
+
+</body>
+</html>
